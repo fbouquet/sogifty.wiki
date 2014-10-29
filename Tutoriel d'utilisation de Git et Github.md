@@ -11,7 +11,7 @@ Le premier réflexe à avoir avant toute modification du projet, c'est d'effectu
 
 `git pull`
 
-Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec la commande suivante : 
+C'est l'équivalent d'un `svn up`. Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec la commande suivante : 
 
 `git commit -m "Un message **vraiment** explicatif`
 
