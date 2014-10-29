@@ -23,3 +23,9 @@ Attention : un commit ne va pas mettre à jour directement le dépôt sur Github
 `git push`
 
 **Attention :** un simple `git push` va mettre à jour la branche principale du dépôt (master). Pour travailler proprement à plusieurs, on préférera utiliser des branches. La partie "Gestion des branches" plus loin explique la manière dont il faut s'y prendre.
+
+# Les issues
+
+## Todo list
+
+Un grand avantage d'utiliser Github est d'avoir une liste de choses à faire interactive et liée au code. 
