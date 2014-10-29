@@ -20,3 +20,5 @@ C'est l'équivalent d'un `svn up`. Lorsqu'on a apporté des modifications au dé
 Attention : un commit ne va pas mettre à jour directement le dépôt sur Github. Pour appliquer ses commits au dépôt, il faut penser à taper la commande suivante.
 
 `git push`
+
+**Attention :** un simple `git push` va mettre à jour la branche principale du dépôt (master). Pour travailler proprement à plusieurs, on préférera utiliser des branches. La partie "Gestion des branches" plus loin explique la manière dont il faut s'y prendre.
