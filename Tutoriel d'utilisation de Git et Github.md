@@ -7,4 +7,6 @@ On peut cloner le dépôt Git en exécutant la commande suivante :
 
 `git status` permet de voir le statut de sa version locale du dépôt, en particulier les modifications apportées à commiter.
 
-Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec la commande `git commit -m "Un message **vraiment** explicatif`, ou bien `git commit --all -m "Un message **vraiment** explicatif` s'il y a des suppressions à prendre en compte.
+Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec la commande suivante : 
+`git commit -m "Un message **vraiment** explicatif`
+ou bien `git commit --all -m "Un message **vraiment** explicatif` s'il y a des suppressions à prendre en compte.
