@@ -11,11 +11,12 @@ Le premier réflexe à avoir avant toute modification du projet, c'est d'effectu
 
 `git pull`
 
-C'est l'équivalent d'un `svn up`. Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec la commande suivante : 
+C'est l'équivalent d'un `svn up`. Lorsqu'on a apporté des modifications au dépôt, on peut d'abord les enregistrer _localement_ avec les commandes suivantes : 
+
+`git add --all .` (--all nécessaire uniquement s'il y a des suppressions de fichiers à prendre en compte)
 
 `git commit -m "Un message **vraiment** explicatif`
 
-ou bien 
+Attention : un commit ne va pas mettre à jour directement le dépôt sur Github. Pour appliquer ses commits au dépôt, il faut penser à taper la commande suivante.
 
-`git commit --all -m "Un message **vraiment** explicatif` s'il y a des suppressions à prendre en compte.
-
+`git push`
