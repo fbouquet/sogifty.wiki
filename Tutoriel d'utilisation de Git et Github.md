@@ -82,13 +82,13 @@ Une bonne idée est d'utiliser la branche master comme branche la plus stable, p
 
 Lorsqu'un contributeur veut résoudre une issue, il/elle va tout d'abord s'assurer qu'il/elle a la dernière version de la branche develop :
 
-`git checkout develop
+    git checkout develop
 
-git pull origin develop`
+    git pull origin develop`
 
 Puis il/elle va créer une nouvelle branche :
 
-`git checkout -b nouvelle_branche`
+`git checkout -b nouvelle_branche
 
 Il/elle pourra alors effectuer toutes les modifications nécessaires avant de les sauvegarder :
 
