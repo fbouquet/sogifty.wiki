@@ -116,7 +116,7 @@ Les méthodes de grand-mères marchent parfois très bien. C'est le cas à mon s
     git pull origin develop
     git merge nouvelle_branche
 
-git nous informe alors des fichiers posant problème. On peut ouvrir ces fichiers avec son éditeur habituel, on trouvera alors des zones de texte du style suivant :
+git nous informe alors des fichiers posant problème (sinon, on peut obtenir l'information via un `git status`). On peut ouvrir ces fichiers avec son éditeur habituel, on trouvera alors des zones de texte du style suivant :
 
     <<<<<<< HEAD 
     [... code de la branche develop] 
@@ -150,6 +150,10 @@ On peut utiliser un outil pour résoudre les conflits en tapant la commande suiv
 `git mergetool`
 
 On peut configurer git pour que cette commande fasse appel à un logiciel de résolution de conflits particulier. Chercher sur Google pour ce faire.
+
+## Autre tutoriel
+
+Voici un autre tutoriel sur la résolution de conflits, qui reprend ce que j'ai dit au niveau de la résolution manuelle, avec quelques bonus : [https://rtcamp.com/tutorials/git/git-resolve-merge-conflicts/](https://rtcamp.com/tutorials/git/git-resolve-merge-conflicts/).
 
 # Interruption du travail
 
