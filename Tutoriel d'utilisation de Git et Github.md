@@ -83,8 +83,7 @@ Une bonne idée est d'utiliser la branche master comme branche la plus stable, p
 Lorsqu'un contributeur veut résoudre une issue, il/elle va tout d'abord s'assurer qu'il/elle a la dernière version de la branche develop :
 
     git checkout develop
-
-    git pull origin develop`
+    git pull origin develop
 
 Puis il/elle va créer une nouvelle branche :
 
@@ -92,13 +91,10 @@ Puis il/elle va créer une nouvelle branche :
 
 Il/elle pourra alors effectuer toutes les modifications nécessaires avant de les sauvegarder :
 
-`cd racine_du_depot
-
-git add --all .
-
-git commit -m "Message explicatif"
-
-git push origin nouvelle_branche`
+    cd racine_du_depot
+    git add --all .
+    git commit -m "Message explicatif"
+    git push origin nouvelle_branche
 
 Le contributeur peut alors se rendre sur Github pour créer une pull request en comparant nouvelle_branche à develop.
 
@@ -112,33 +108,24 @@ La plupart des conflits simples sont gérés automatiquement par git, de manièr
 
 Les méthodes de grand-mères marchent parfois très bien. C'est le cas à mon sens pour la gestion des conflits sur git, que je préfère faire manuellement plutôt qu'avec un outil. Pour ce faire, on va d'abord faire un merge de nouvelle_branche dans develop :
 
-`git checkout develop
-
-git pull origin develop
-
-git merge nouvelle_branche`
+    git checkout develop
+    git pull origin develop
+    git merge nouvelle_branche
 
 git nous informe alors des fichiers posant problème. On peut ouvrir ces fichiers avec son éditeur habituel, on trouvera alors des zones de texte du style suivant :
 
-`<<<<<<< HEAD 
-
-[... code de la branche develop] 
-
-======= 
-
-[... code de la branche nouvelle_branche] 
-
->>>>>>> nouvelle_branche`
+    <<<<<<< HEAD 
+    [... code de la branche develop] 
+    ======= 
+    [... code de la branche nouvelle_branche] 
+    >>>>>>> nouvelle_branche
 
 On remplace alors cet ensemble par un code correct (peut être celui de develop, de nouvelle_branche) ou un mix des deux selon les cas) et on vérifie qu'il ne reste plus de marqueurs de conflits dans les fichiers à problème. On peut alors terminer la fusion :
 
-`cd racine_du_depot
-
-git add --all .
-
-git commit -m "Résolution du conflit pour [blabla]"
-
-git push origin develop`
+    cd racine_du_depot
+    git add --all .
+    git commit -m "Résolution du conflit pour [blabla]"
+    git push origin develop
 
 On ira également sur Github pour fermer manuellement l'issue via le bouton "Close issue" et la pull request via le bouton "Close pull request". Le conflit est alors résolu.
 
