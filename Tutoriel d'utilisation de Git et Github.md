@@ -99,3 +99,62 @@ git push origin nouvelle_branche`
 Le contributeur peut alors se rendre sur Github pour créer une pull request en comparant nouvelle_branche à develop.
 
 ![Nouvelle pull request](http://pcconviction.com/sogifty/pull_new.png)
+
+# Gestion des conflits
+
+La plupart des conflits simples sont gérés automatiquement par git, de manière transparente. Le bouton "Merge pull request" est grisé ? Aïe, on a un conflit. Mais pas de panique, il est généralement simple de le régler.
+
+## Résoudre les conflits "à l'ancienne"
+
+Les méthodes de grand-mères marchent parfois très bien. C'est le cas à mon sens pour la gestion des conflits sur git, que je préfère faire manuellement plutôt qu'avec un outil. Pour ce faire, on va d'abord faire un merge de nouvelle_branche dans develop :
+
+`git checkout develop
+git pull origin develop
+git merge nouvelle_branche`
+
+git nous informe alors des fichiers posant problème. On peut ouvrir ces fichiers avec son éditeur habituel, on trouvera alors des zones de texte du style suivant :
+
+`<<<<<<< HEAD 
+[... code de la branche develop] 
+======= 
+[... code de la branche nouvelle_branche] 
+>>>>>>> nouvelle_branche`
+
+On remplace alors cet ensemble par un code correct (peut être celui de develop, de nouvelle_branche) ou un mix des deux selon les cas) et on vérifie qu'il ne reste plus de marqueurs de conflits dans les fichiers à problème. On peut alors terminer la fusion :
+
+`cd racine_du_depot
+git add --all .
+git commit -m "Résolution du conflit pour [blabla]"
+git push origin develop`
+
+On ira également sur Github pour fermer manuellement l'issue via le bouton "Close issue" et la pull request via le bouton "Close pull request". Le conflit est alors résolu.
+
+## Des solutions radicales
+
+Si on est un peu bourrin, on peut directement choisir de garder la version de develop ou sa version pour un fichier. Pour garder la version de develop du fichier filename.java :
+
+`git checkout --theirs filename.java`
+
+Et pour garder la sienne :
+
+`git checkout --ours filename.java`
+
+## Avec un outil
+
+On peut utiliser un outil pour résoudre les conflits en tapant la commande suivante :
+
+`git mergetool`
+
+On peut configurer git pour que cette commande fasse appel à un logiciel de résolution de conflits particulier. Chercher sur Google pour ce faire.
+
+# Historique
+
+git garde la trace de toutes les modifications apportées au dépôt. On peut en avoir un aperçu en tapant la commande suivante :
+
+`git log`
+
+En cas de problème extrême, on peut toujours trouver une solution, qui dans le cas le plus radicale va se faire à coup de `git rebase`. C'est quelque chose d'un peu complexe et dont on ne devrait pas avoir besoin, aussi je ne prends pas le temps de détailler cette solution ici. Mais il m'est arrivé de le faire une fois, aussi devrais-je être capable de le refaire en cas de besoin.
+
+# Fichiers non versionnés
+
+git permet d'empêcher la mise sur le dépôt de certains fichiers locaux, ce qui peut être utile pour ne pas mettre en ligne des fichiers binaires résultant de la compilation des sources ou encore pour cacher des informations non destinées au public : les identifiants de la base de données par exemple. Le fichier à éditer dans ce but est le .gitignore à la racine du dépôt.
