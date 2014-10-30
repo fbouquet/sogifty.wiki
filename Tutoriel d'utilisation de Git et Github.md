@@ -24,6 +24,10 @@ Attention : un commit ne va pas mettre à jour directement le dépôt sur Github
 
 **Attention :** un simple `git push` va mettre à jour la branche principale du dépôt (master). Pour travailler proprement à plusieurs, on préférera utiliser des branches. La partie "Gestion des branches" plus loin explique la manière dont il faut s'y prendre.
 
+Lorsque qu'en faisant un `git status` on se rend compte qu'on a modifié un fichier auquel on ne voulait pas toucher ou qu'on veut jeter notre travail sur un fichier en particulier, on peut restaurer le fichier à l'état dans lequel il se trouvait au dernier commit en tapant la commande suivante :
+
+`git checkout fichier_en_question`
+
 # Les issues
 
 ## Todo list
@@ -146,6 +150,16 @@ On peut utiliser un outil pour résoudre les conflits en tapant la commande suiv
 `git mergetool`
 
 On peut configurer git pour que cette commande fasse appel à un logiciel de résolution de conflits particulier. Chercher sur Google pour ce faire.
+
+# Interruption du travail
+
+Un collaborateur travaille sur une branche mais doit changer de branche de suite pour une raison ou une autre ? Pas de problème. Il/elle va pouvoir garder les modifications sur le coude en tapant la commande suivante :
+
+`git stash`
+
+Le collaborateur peut alors changer de branche (`git checkout autre_branche`) et, au retour sur la branche sur laquelle le travail a été interrompu, récupérer les modifications en effectuant :
+
+`git stash pop`
 
 # Historique
 
