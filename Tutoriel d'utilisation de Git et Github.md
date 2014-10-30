@@ -54,9 +54,9 @@ Avant de passer à une présentation des pulls requests, précisons qu'il est po
 
 Les pull requests sont un moyen très efficient de "merger" du code à la branche principale (nous verrons plus loin comment gérer les branches). Lorsqu'un contributeur a terminé son travail sur une issue dans une branche séparée et qu'il a fait un push de ses modifications, il peut très facilement créer une pull request sur son code. Comme on peut le voir sur l'exemple ci-dessous, une pull request met en évidence de façon très lisible toutes les modifications apportées, qu'on peut voir dans l'onglet "Files changed" de la pull request.
 
-Dans l'onglet "Conversation" de la pull request, tout le monde peut ajouter un commentaire ; on peut même écrire un commentaire sur une partie bien précise du code ! Si tout semble correct, le "reviewer" peut écrire un commentaire disant juste "+1", ce qui signifie que la personne à l'origine de la pull request peut fusionner son code sur la branche principale.
-
 ![Comparaison de code](http://pcconviction.com/sogifty/pull_code_comparison.png)
+
+Dans l'onglet "Conversation" de la pull request, tout le monde peut ajouter un commentaire ; on peut même écrire un commentaire sur une partie bien précise du code ! Si tout semble correct, le "reviewer" peut écrire un commentaire disant juste "+1", ce qui signifie que la personne à l'origine de la pull request peut fusionner son code sur la branche principale.
 
 ![Commentaires dans une pull request](http://pcconviction.com/sogifty/pull_comments.png)
 
@@ -67,3 +67,7 @@ Lorsqu'il/elle a reçu un "+1" sur sa pull request, le contributeur peut cliquer
 Comme on peut le voir sur l'image ci-dessus, Github permet également d'avoir recours à des outils d'intégration continue tels que Circle CI ; je n'ai cependant pas participé à l'installation de cette procédure. A voir si ce serait vraiment utile et pas trop complexe à mettre en place pour ce projet.
 
 ## Quelques bonnes pratiques à adopter
+
+Il faut veiller au maximum à ce qu'_une pull request ne résolve qu'une issue_, de manière à avoir quelque chose de clair à tout moment. Lorsque l'on crée une pull request, on peut signaler "Fixe #[num_issue]" : cela lie la pull request à l'issue correspondante, et lorsque le contributeur fusionne le code en cliquant sur le bouton "Merge pull request", cela ferme automatiquement l'issue.
+
+Stop au code obscur intégré à la branche principale ! Faire passer toutes les modifications par des pull requests est une bonne pratique pour assurer la qualité du code et sa pérennité. Il suffit pour cela de définir qui va faire la revue de code (tout le monde selon le temps disponible, binôme ?).
