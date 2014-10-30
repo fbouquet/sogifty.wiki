@@ -37,3 +37,7 @@ Voici ce à quoi ressemble une issue :
 ![Exemple d'issue](http://pcconviction.com/sogifty/issues_example.png)
 
 A noter que lorsqu'il y a du neuf du côté des issues ou des pull requests (que nous allons détailler plus loin), les contributeurs du dépôt reçoivent des notifications par e-mail, sauf paramétrage contraire de leurs comptes (pour éviter la pollution de sa boîte mail, on peut mettre un filtre pour recevoir les mails de Github dans un dossier spécial). C'est une bonne façon de se tenir au courant de tout ce qui se passe sur le projet.
+
+On peut également mettre des labels sur les issues de Github, très utiles pour déterminer visuellement s'il s'agit d'un bug à fixer ou d'une amélioration à effectuer, si le travail concerne le serveur ou l'application Android ... Dans l'exemple suivant, l'issue concerne un bug qui devrait être facile à résoudre ("low hanging fruit") ; il est aisément possible d'ajouter des tags personnalisés, y compris si l'on veut franciser certains labels tels qu'"enhancement".
+
+![Labels issues](http://pcconviction.com/sogifty/issues_labels.png)
