@@ -71,3 +71,31 @@ Comme on peut le voir sur l'image ci-dessus, Github permet également d'avoir re
 Il faut veiller au maximum à ce qu'_une pull request ne résolve qu'une issue_, de manière à avoir quelque chose de clair à tout moment. Lorsque l'on crée une pull request, on peut signaler "Fixe #[num_issue]" : cela lie la pull request à l'issue correspondante, et lorsque le contributeur fusionne le code en cliquant sur le bouton "Merge pull request", cela ferme automatiquement l'issue.
 
 Stop au code obscur intégré à la branche principale ! Faire passer toutes les modifications par des pull requests est une bonne pratique pour assurer la qualité du code et sa pérennité. Il suffit pour cela de définir qui va faire la revue de code (tout le monde selon le temps disponible, binôme ?).
+
+# Gestion des branches
+
+## Les branches stables
+
+Une bonne idée est d'utiliser la branche master comme branche la plus stable, pour laquelle le projet fonctionne assurément bien. On pourra utiliser la branche develop comme un "laboratoire" : on y fusionnera les modifications apportées. En cas de gros problème, cela permettra d'avoir toujours une version propre du projet : la branche master.
+
+## Les branches de développement
+
+Lorsqu'un contributeur veut résoudre une issue, il/elle va tout d'abord s'assurer qu'il/elle a la dernière version de la branche develop :
+
+`git checkout develop
+git pull origin develop`
+
+Puis il/elle va créer une nouvelle branche :
+
+`git checkout -b nouvelle_branche`
+
+Il/elle pourra alors effectuer toutes les modifications nécessaires avant de les sauvegarder :
+
+`cd racine_du_depot
+git add --all .
+git commit -m "Message explicatif"
+git push origin nouvelle_branche`
+
+Le contributeur peut alors se rendre sur Github pour créer une pull request en comparant nouvelle_branche à develop.
+
+![Nouvelle pull request](http://pcconviction.com/sogifty/pull_new.png)
