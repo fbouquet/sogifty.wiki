@@ -41,3 +41,5 @@ A noter que lorsqu'il y a du neuf du côté des issues ou des pull requests (que
 On peut également mettre des labels sur les issues de Github, très utiles pour déterminer visuellement s'il s'agit d'un bug à fixer ou d'une amélioration à effectuer, si le travail concerne le serveur ou l'application Android ... Dans l'exemple suivant, l'issue concerne un bug qui devrait être facile à résoudre ("low hanging fruit") ; il est aisément possible d'ajouter des tags personnalisés, y compris si l'on veut franciser certains labels tels qu'"enhancement".
 
 ![Labels issues](http://pcconviction.com/sogifty/issues_labels.png)
+
+Avant de passer à une présentation des pulls requests, précisons qu'il est possible d'assigner chaque issue à un contributeur : cela permet à chacun de déterminer rapidement ce qu'il/elle a à faire, et cela évite que deux personnes travaillent sur la même chose pour se rendre compte à la fin qu'elles ont restitué le même travail et qu'elles se retrouvent avec un conflit à régler.
