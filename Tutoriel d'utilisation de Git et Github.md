@@ -16,7 +16,7 @@ C'est l'équivalent d'un `svn up`. Lorsqu'on a apporté des modifications au dé
 
 `git add --all .` (--all nécessaire uniquement s'il y a des suppressions de fichiers à prendre en compte)
 
-`git commit -m "Un message **vraiment** explicatif`
+`git commit -m "Un message **vraiment** explicatif"`
 
 Attention : un commit ne va pas mettre à jour directement le dépôt sur Github. Pour appliquer ses commits au dépôt, il faut penser à taper la commande suivante.
 
