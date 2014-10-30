@@ -31,3 +31,9 @@ Attention : un commit ne va pas mettre à jour directement le dépôt sur Github
 Un grand avantage d'utiliser Github est d'avoir une liste de choses à faire interactive et liée au code. En cliquant (entre autres) sur l'icône ![Icône issues](http://pcconviction.com/sogifty/issues_icon.png), on accède à la page suivante :
 
 ![Accueil issues](http://pcconviction.com/sogifty/issues_home.png)
+
+Voici ce à quoi ressemble une issue :
+
+![Exemple d'issue](http://pcconviction.com/sogifty/issues_example.png)
+
+A noter que lorsqu'il y a du neuf du côté des issues ou des pull requests (que nous allons détailler plus loin), les contributeurs du dépôt reçoivent des notifications par e-mail, sauf paramétrage contraire de leurs comptes (pour éviter la pollution de sa boîte mail, on peut mettre un filtre pour recevoir les mails de Github dans un dossier spécial). C'est une bonne façon de se tenir au courant de tout ce qui se passe sur le projet.
