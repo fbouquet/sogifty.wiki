@@ -3,13 +3,20 @@
 == Inscription d'un utilisateur
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/register
+
 * Requête : POST  
+
 * Entrée : JSON  
     {
         "email": "coucou@moi.com", 
         "pwd": "superpwd"
     }
-* Sortie : JSON
+
+* Succés : JSON
     {
         "id"="1"
     }
+
+* Erreur : 
+    409 : L'utilisateur est déjà inscrit.
+    500 : Erreur interne.
