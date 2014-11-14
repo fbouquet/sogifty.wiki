@@ -1,12 +1,11 @@
 = Utilisateur
 
-== Création d'un utilisateur
+== Inscription d'un utilisateur
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user  
+* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/register
 * Requête : POST  
 * Entrée : JSON  
     {
-        "name": "Moi", 
         "email": "coucou@moi.com", 
         "pwd": "superpwd"
     }
