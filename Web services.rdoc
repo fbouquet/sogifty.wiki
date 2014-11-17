@@ -20,3 +20,25 @@
 * Erreur : 
     409 : L'utilisateur est déjà inscrit.
     500 : Erreur interne.
+
+
+== Connexion d'un utilisateur
+
+* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/login
+
+* Requête : POST  
+
+* Entrée : JSON  
+    {
+        "email": "coucou@moi.com", 
+        "pwd": "superpwd"
+    }
+
+* Succés : JSON
+    {
+        "id"="1"
+    }
+
+* Erreur : 
+    404 : Aucun utilisateur trouvé avec ces identifiants.
+    500 : Erreur interne.
