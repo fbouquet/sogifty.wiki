@@ -42,3 +42,38 @@
 * Erreur : 
     404 : Aucun utilisateur trouvé avec ces identifiants.
     500 : Erreur interne.
+
+== Liste d'amis d'un utilisateur
+
+* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/1/friends
+
+* Requête : GET
+
+* Entrée : rien
+
+* Succés : JSON
+    [
+        {
+            "birthdate": "10-01-1992",
+            "user": {
+                "pwd": "pass",
+                "email": "thomas@mail.com",
+                "id": 1
+            },
+            "name": "Super mega friend",
+            "id": 6
+        },
+        {
+            "birthdate": "17-11-1991",
+            "user": {
+                "pwd": "pass",
+                "email": "thomas@mail.com",
+                "id": 1
+            },
+            "name": "ami",
+            "id": 1
+        }
+    ]
+
+* Erreur : 
+    500 : Erreur interne.
