@@ -141,4 +141,5 @@
 * Succès : 200
 
 * Erreur : 
+    404 : Impossible de trouver l'objet à supprimer.
     500 : Erreur interne.
