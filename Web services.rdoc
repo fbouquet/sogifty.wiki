@@ -3,6 +3,7 @@
 == Inscription d'un utilisateur
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/register
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/register
 
 * Requête : POST  
 
@@ -25,6 +26,7 @@
 == Connexion d'un utilisateur
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/login
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/login
 
 * Requête : POST  
 
@@ -46,6 +48,7 @@
 == Liste d'amis d'un utilisateur
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/1/friends
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends
 
 * Requête : GET
 
@@ -75,6 +78,20 @@
         }
     ]
 
+* Futur succès : JSON
+    [
+        {
+            "birthdate": "10-01-1992",
+            "name": "Super mega friend",
+            "id": 6
+        },
+        {
+            "birthdate": "17-11-1991",
+            "name": "ami",
+            "id": 1
+        }
+    ]
+
 * Erreur : 
     500 : Erreur interne.
 
@@ -84,6 +101,7 @@
 == Création d'un ami
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends
 
 * Requête : POST  
 
@@ -92,6 +110,12 @@
         "name": "Mon ami", 
         "birthdate": "25-12-1992",
         "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
+    }
+
+* Future entrée : JSON  
+    {
+        "name": "Mon ami", 
+        "birthdate": "25-12-1992"
     }
 
 * Succès : JSON
@@ -106,6 +130,7 @@
 == Modification d'un ami
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend/7
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends/7
 
 * Requête : PUT  
 
@@ -114,6 +139,12 @@
         "name": "Mon ami modification", 
         "birthdate": "14-12-1992",
         "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
+    }
+
+* Future entrée : JSON  
+    {
+        "name": "Mon ami modification", 
+        "birthdate": "14-12-1992"
     }
 
 * Succès : JSON
@@ -128,6 +159,7 @@
 == Suppression d'un ami
 
 * URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend/7
+* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends/7
 
 * Requête : DELETE  
 
@@ -137,6 +169,8 @@
         "birthdate": "14-12-1992",
         "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
     }
+
+* Future entrée : rien
 
 * Succès : 200
 
