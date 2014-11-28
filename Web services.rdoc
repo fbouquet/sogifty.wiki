@@ -2,8 +2,7 @@
 
 == Inscription d'un utilisateur
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/register
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/register
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/register
 
 * Requête : POST  
 
@@ -25,8 +24,7 @@
 
 == Connexion d'un utilisateur
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/login
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/login
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/login
 
 * Requête : POST  
 
@@ -47,38 +45,13 @@
 
 == Liste d'amis d'un utilisateur
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/user/1/friends
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/users/{userId}/friends
 
 * Requête : GET
 
 * Entrée : rien
 
 * Succès : JSON
-    [
-        {
-            "birthdate": "10-01-1992",
-            "user": {
-                "pwd": "pass",
-                "email": "thomas@mail.com",
-                "id": 1
-            },
-            "name": "Super mega friend",
-            "id": 6
-        },
-        {
-            "birthdate": "17-11-1991",
-            "user": {
-                "pwd": "pass",
-                "email": "thomas@mail.com",
-                "id": 1
-            },
-            "name": "ami",
-            "id": 1
-        }
-    ]
-
-* Futur succès : JSON
     [
         {
             "birthdate": "10-01-1992",
@@ -100,19 +73,11 @@
 
 == Création d'un ami
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/users/{userId}/friends
 
 * Requête : POST  
 
 * Entrée : JSON  
-    {
-        "name": "Mon ami", 
-        "birthdate": "25-12-1992",
-        "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
-    }
-
-* Future entrée : JSON  
     {
         "name": "Mon ami", 
         "birthdate": "25-12-1992"
@@ -129,19 +94,10 @@
 
 == Modification d'un ami
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend/7
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends/7
-
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/users/{userId}/friends/{friendId}
 * Requête : PUT  
 
 * Entrée : JSON  
-    {
-        "name": "Mon ami modification", 
-        "birthdate": "14-12-1992",
-        "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
-    }
-
-* Future entrée : JSON  
     {
         "name": "Mon ami modification", 
         "birthdate": "14-12-1992"
@@ -158,19 +114,11 @@
 
 == Suppression d'un ami
 
-* URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/friend/7
-* Future URL : http://sogifty-api-env-9wjtpmmtjk.elasticbeanstalk.com/api/users/1/friends/7
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/users/{userId}/friends/{friendId}
 
 * Requête : DELETE  
 
-* Entrée : JSON  
-    {
-        "name": "Mon ami modification", 
-        "birthdate": "14-12-1992",
-        "user": {"id": "1", "email": "thomas@mail.com", "pwd": "pass"}
-    }
-
-* Future entrée : rien
+* Entrée : rien
 
 * Succès : 200
 
