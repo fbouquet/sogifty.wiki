@@ -70,12 +70,10 @@
     {
         "tags": [
             {
-                "label": "rugby",
-                "id": 2
+                "label": "rugby"
             },
             {
-                "label": "tolkien",
-                "id": 1
+                "label": "tolkien"
             }
         ],
         "birthdate": "27-01-1993",
@@ -85,12 +83,10 @@
  {
         "tags": [
             {
-                "label": "football",
-                "id": 4
+                "label": "football"
             },
             {
-                "label": "ballon",
-                "id": 3
+                "label": "ballon"
             }
         ],
         "birthdate": "27-11-1991",
@@ -136,6 +132,18 @@
         "name": "Mon ami modification", 
         "birthdate": "14-12-1992"
     }
+
+* Future entrée (après merge) : JSON  
+    {
+        "tags": [
+                 {"label":"tag1"},
+                 {"label":"tag1"}
+                ],
+        "name": "Mon ami modification", 
+        "birthdate": "14-12-1992"
+    }
+
+Remarque : le tableau tags peut-être vide et peut même être omis.
 
 * Succès (exemple) : JSON
     {
