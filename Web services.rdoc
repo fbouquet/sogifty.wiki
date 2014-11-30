@@ -12,7 +12,7 @@
         "pwd": "superpwd"
     }
 
-* Succès : JSON
+* Succès (exemple) : JSON
     {
         "id"="1"
     }
@@ -34,7 +34,7 @@
         "pwd": "superpwd"
     }
 
-* Succès : JSON
+* Succès (exemple) : JSON
     {
         "id"="1"
     }
@@ -51,7 +51,7 @@
 
 * Entrée : rien
 
-* Succès : JSON
+* Succès (exemple) : JSON
     [
         {
             "birthdate": "10-01-1992",
@@ -64,6 +64,40 @@
             "id": 1
         }
     ]
+
+* Futur succès (après merge): JSON
+[
+    {
+        "tags": [
+            {
+                "label": "rugby",
+                "id": 2
+            },
+            {
+                "label": "tolkien",
+                "id": 1
+            }
+        ],
+        "birthdate": "27-01-1993",
+        "name": "Ami1",
+        "id": 92
+    },
+ {
+        "tags": [
+            {
+                "label": "football",
+                "id": 4
+            },
+            {
+                "label": "ballon",
+                "id": 3
+            }
+        ],
+        "birthdate": "27-11-1991",
+        "name": "Ami2",
+        "id": 91
+    }
+]
 
 * Erreur : 
     500 : Erreur interne.
@@ -83,7 +117,7 @@
         "birthdate": "25-12-1992"
     }
 
-* Succès : JSON
+* Succès (exemple) : JSON
     {
         "id"="7"
     }
@@ -103,7 +137,7 @@
         "birthdate": "14-12-1992"
     }
 
-* Succès : JSON
+* Succès (exemple) : JSON
     {
         "id"="7"
     }
