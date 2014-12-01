@@ -137,7 +137,7 @@
     {
         "tags": [
                  {"label":"tag1"},
-                 {"label":"tag1"}
+                 {"label":"tag2"}
                 ],
         "name": "Mon ami modification", 
         "birthdate": "14-12-1992"
