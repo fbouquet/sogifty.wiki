@@ -109,9 +109,15 @@
 
 * Entrée : JSON  
     {
+        "tags": [
+                 {"label":"tag1"},
+                 {"label":"tag2"}
+                ],
         "name": "Mon ami", 
         "birthdate": "25-12-1992"
     }
+
+Remarque : le tableau tags peut-être vide et peut même être absent.
 
 * Succès (exemple) : JSON
     {
@@ -143,7 +149,7 @@
         "birthdate": "14-12-1992"
     }
 
-Remarque : le tableau tags peut-être vide et peut même être omis.
+Remarque : le tableau tags peut-être vide et peut même être absent.
 
 * Succès (exemple) : JSON
     {
@@ -167,3 +173,25 @@ Remarque : le tableau tags peut-être vide et peut même être omis.
 * Erreur : 
     404 : Impossible de trouver l'objet à supprimer.
     500 : Erreur interne.
+
+
+= Tags
+
+== Obtention de la liste des tags sur le serveur
+
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/tags
+
+* Requête : POST  
+
+* Entrée : rien
+
+* Succès (exemple) : JSON
+    [
+        {"label":"tag1"},
+        {"label":"tag2"},
+        {"label":"tagOriginal"}
+    ]
+
+* Erreur :
+    500 : Erreur interne.
+
