@@ -51,49 +51,35 @@
 
 * Entrée : rien
 
-* Succès (exemple) : JSON
-    [
-        {
-            "birthdate": "10-01-1992",
-            "name": "Super mega friend",
-            "id": 6
-        },
-        {
-            "birthdate": "17-11-1991",
-            "name": "ami",
-            "id": 1
-        }
-    ]
-
-* Futur succès (après merge): JSON
-[
-    {
-        "tags": [
-            {
-                "label": "rugby"
-            },
-            {
-                "label": "tolkien"
-            }
-        ],
-        "birthdate": "27-01-1993",
-        "name": "Ami1",
-        "id": 92
-    },
- {
-        "tags": [
-            {
-                "label": "football"
-            },
-            {
-                "label": "ballon"
-            }
-        ],
-        "birthdate": "27-11-1991",
-        "name": "Ami2",
-        "id": 91
-    }
-]
+* Succès (exemple) : JSON                                                                                                                 
+  [
+      {
+          "tags": [
+              {
+                  "label": "rugby"
+              },
+              {
+                  "label": "tolkien"
+              }
+          ],
+          "birthdate": "27-01-1993",
+          "name": "Ami1",
+          "id": 92
+      },
+      {
+          "tags": [
+              {
+                  "label": "football"
+              },
+              {
+                  "label": "ballon"
+              }
+          ],
+          "birthdate": "27-11-1991",
+          "name": "Ami2",
+          "id": 91
+      }
+  ]
 
 * Erreur : 
     500 : Erreur interne.
@@ -134,20 +120,14 @@ Remarque : le tableau tags peut-être vide et peut même être absent.
 * Requête : PUT  
 
 * Entrée : JSON  
-    {
-        "name": "Mon ami modification", 
-        "birthdate": "14-12-1992"
-    }
-
-* Future entrée (après merge) : JSON  
-    {
+   {
         "tags": [
                  {"label":"tag1"},
                  {"label":"tag2"}
                 ],
-        "name": "Mon ami modification", 
+        "name": "Mon ami modifié", 
         "birthdate": "14-12-1992"
-    }
+   }
 
 Remarque : le tableau tags peut-être vide et peut même être absent.
 
