@@ -154,7 +154,31 @@ Remarque : le tableau tags peut-être vide et peut même être absent.
     404 : Impossible de trouver l'objet à supprimer.
     500 : Erreur interne.
 
+== Liste de cadeaux d'un ami
 
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/users/{userId}/friends/{friendId}/gifts
+
+* Requête : GET  
+
+* Entrée : rien
+
+* Succès (exemple) : JSON
+    [
+        {
+            pictureUrl: "http://i2.cdscdn.com/pdt2/2/6/5/1/200x200/9782266146265/rw/j-r-r-tolkien-une-biographie.jpg"
+            price: "6€80"
+            url: "http://www.cdiscount.com/livres-bd/livres-litterature/j-r-r-tolkien-une-biographie/f-105020501-9782266146265.html#mpos=5|cd"
+            description: "fantasy | Pocket Edition revue et augmentée"
+            name: "JRR Tolkien, une biographie"
+            id: 336
+        },
+        {
+            ...
+        },...
+    ]
+
+* Erreur : 
+    500 : Erreur interne.
 = Tags
 
 == Obtention de la liste des tags sur le serveur
