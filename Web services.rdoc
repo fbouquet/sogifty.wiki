@@ -79,6 +79,8 @@
           ],
           "birthdate": "27-11-1991",
           "name": "Ami2",
+          "firstName": "Sonprénom2",
+          "avatarPath": "/path/to/avatar",
           "id": 91
       }
   ]
