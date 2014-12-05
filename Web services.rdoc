@@ -64,6 +64,8 @@
           ],
           "birthdate": "27-01-1993",
           "name": "Ami1",
+          "firstName": "Sonprénom",
+          "avatarPath": "/path/to/avatar",
           "id": 92
       },
       {
