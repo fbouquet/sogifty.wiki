@@ -211,3 +211,31 @@ Remarques :
 * Erreur :
     500 : Erreur interne.
 
+= Configuration
+
+== Obtention de la configuration (disponible après merge et déploiement)
+
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/config
+
+* Requête : GET
+
+* Entrée : rien
+
+* Succès (exemple) : JSON
+    {
+        "tags": [
+            {
+                "label": "tag1"
+            },
+            {
+                "label": "tag3"
+            },
+            {
+                "label": "tag2"
+            }
+        ],
+        "preferences": {
+            "numberOfTags": 10,
+            "numberOfGifts": 10
+        }
+    }
