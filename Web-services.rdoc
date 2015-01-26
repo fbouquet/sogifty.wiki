@@ -213,7 +213,7 @@ Remarques :
 
 = Configuration
 
-== Obtention de la configuration (disponible après merge et déploiement)
+== Obtention de la configuration
 
 * URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/config
 
@@ -239,3 +239,25 @@ Remarques :
             "numberOfGifts": 10
         }
     }
+
+= Journal de bord (logs)
+
+== Afficher les logs
+
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/logs
+
+* Requête : GET
+
+* Entrée : rien
+
+* Succès : Page HTML contenant les logs
+
+== Changer la fréquence de rafraîchissement de la page des logs
+
+* URL : http://sogifty-env-kvaj6nfpcm.elasticbeanstalk.com/api/logs/freq/{frequencyInSeconds}
+
+* Requête : GET
+
+* Entrée : rien
+
+* Succès : Page HTML indiquant que le changement est fait.
