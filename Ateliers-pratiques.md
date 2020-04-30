@@ -11,3 +11,6 @@
 * Tests unitaires
 * Git : utilisation de branches
 
+Prochaine session : 
+* Swagger (outils aidant à concevoir, construire, documenter et consommer des services Web REST)
+* Lombock (générateur automatique de code)
